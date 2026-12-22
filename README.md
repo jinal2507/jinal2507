@@ -33,23 +33,18 @@ me = Developer()
 
 | Category       | Technologies                   |
 | :------------- | :----------------------------- |
-| **Languages**  | Python • C • C# • Dart • PHP   |
-| **Frameworks** | Flutter • .NET                 |
+| **Languages**  | Python • C#                    |
+| **Frameworks** |  .NET                          |
 | **Frontend**   | HTML • CSS                     |
 | **Database**   | MySQL                          |
 | **Tools**      | Git • GitHub • VS Code • Figma |
 
----
 
 ## 📂 Featured Projects
 
 | Project         | Description                    | Technology    |
-| :-------------- | :----------------------------- | :------------ |
-| 🎓 Intervio     | Web-based learning platform    | PHP, MySQL    |
 | 📱 Flutter Apps | Mobile application development | Flutter, Dart |
 | 💻 C# Projects  | Application development        | C#, .NET      |
-
----
 
 ## 📈 My Skill Levels
 
@@ -58,21 +53,15 @@ me = Developer()
 | Python  | Learning & Practicing |
 | C#      | Learning & Practicing |
 | Flutter | Exploring             |
-| Dart    | Practicing            |
 | PHP     | Project Experience    |
 | MySQL   | Project Experience    |
 
----
-
 ## 🌱 Currently Learning
 
-- 📱 Advanced Flutter Development
 - 💻 C# and .NET Development
 - 🗄️ Database Management
 - 🔧 Git & GitHub
 - 🧠 Problem Solving
-
----
 
 ## 🏆 My Achievements & Goals
 
@@ -82,8 +71,6 @@ me = Developer()
 - 🎯 Improve problem-solving skills.
 - 🎯 Become a skilled software developer.
 
----
-
 ## 📊 GitHub Journey
 
 **My Development Activity**
@@ -92,39 +79,18 @@ me = Developer()
 - 🌱 Every commit is a step forward.
 - 🚀 Always working towards becoming better.
 
-**My GitHub Contributions**
-
-Check out my contribution graph below on my GitHub profile.
-
----
-
-## ⚡ Quick Facts
-
-```text
-Name       : Jinal
-Role       : Computer Engineering Student
-Focus      : Software Development
-Languages  : Python, C#, C, Dart, PHP
-Frameworks : Flutter, .NET
-Database   : MySQL
-Goal       : Build useful real-world solutions
-```
-
----
 
 ## 💭 My Developer Philosophy
 
 > "Great developers are not born knowing everything.
 > They grow by learning, experimenting, and building."
 
----
 
 ## 🤝 Let's Connect
 
 - 💻 GitHub: Explore my repositories.
 - 🌱 Always open to learning and collaboration.
 
----
 
 \<p align="center">
 &#x20; \*\*✨ Learn • Build • Improve • Repeat ✨\*\*
