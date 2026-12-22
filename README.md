@@ -1,79 +1,135 @@
 # 👋 Hey, I'm Jinal!
 
-\<p align="center">   \<b>💻 Computer Engineering Student | Flutter Developer | .NET Explorer\</b> \</p>
+\<p align="center">   \*\*Computer Engineering Student | Aspiring Software Developer\*\* \</p>
 
-\<p align="center">   \<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=21&pause=1000&color=58A6FF&center=true&vCenter=true&width=550&lines=Welcome+to+my+GitHub!;Building+Ideas+into+Applications;Learning+%26+Growing+Every+Day;Code.+Create.+Improve](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=21\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=550\&lines=Welcome+to+my+GitHub!;Building+Ideas+into+Applications;Learning+%26+Growing+Every+Day;Code.+Create.+Improve)." /> \</p>
-
----
-
-## 🌸 A Little About Me
-
-- 🎓 Computer Engineering student with a passion for technology.
-- 📱 Building creative applications using Flutter & Dart.
-- 💜 Exploring C# and .NET development.
-- 🧩 Love solving problems and creating useful projects.
-- 🌱 Always curious to learn new technologies.
+\<p align="center">   💻 Code • Create • Explore • Innovate \</p>
 
 ---
 
-## ⚡ My Development Toolkit
+## 👩‍💻 About Me
 
-### 💻 Programming Languages
+```python
+class Developer:
+    name = "Jinal"
+    role = "Computer Engineering Student"
+    languages = ["Python", "C", "C#", "Dart", "PHP"]
+    technologies = ["Flutter", ".NET", "HTML", "CSS", "MySQL"]
+    interests = ["Software Development", "Problem Solving"]
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=dart,cs,c,python,php](https://skillicons.dev/icons?i=dart,cs,c,python,php)" /> \</p>
+    def motto(self):
+        return "Learning today, building tomorrow!"
 
-### 🚀 Frameworks & Platforms
+me = Developer()
+```
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=flutter,dotnet,html,css,mysql](https://skillicons.dev/icons?i=flutter,dotnet,html,css,mysql)" />
-\</p>
-
-### 🎨 Tools I Use
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,figma](https://skillicons.dev/icons?i=git,github,vscode,figma)" />
-\</p>
-
----
-
-## 🚀 Projects & Creations
-
-- 📱 **Flutter Applications** – Exploring mobile app development.
-- 🌐 **Intervio** – A web-based learning project.
-- 💻 **C# Projects** – Practicing application development.
+- 🎓 Computer Engineering student passionate about technology.
+- 🚀 Love building creative and useful projects.
+- 📱 Interested in mobile and web development.
+- 🌱 Always learning something new.
 
 ---
 
-## 📈 My GitHub Journey
+## 🛠️ My Tech Stack
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true)" /> \</p>
+| Category       | Technologies                   |
+| :------------- | :----------------------------- |
+| **Languages**  | Python • C • C# • Dart • PHP   |
+| **Frameworks** | Flutter • .NET                 |
+| **Frontend**   | HTML • CSS                     |
+| **Database**   | MySQL                          |
+| **Tools**      | Git • GitHub • VS Code • Figma |
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+---
+
+## 📂 Featured Projects
+
+| Project         | Description                    | Technology    |
+| :-------------- | :----------------------------- | :------------ |
+| 🎓 Intervio     | Web-based learning platform    | PHP, MySQL    |
+| 📱 Flutter Apps | Mobile application development | Flutter, Dart |
+| 💻 C# Projects  | Application development        | C#, .NET      |
+
+---
+
+## 📈 My Skill Levels
+
+| Skill   | Level                 |
+| :------ | :-------------------- |
+| Python  | Learning & Practicing |
+| C#      | Learning & Practicing |
+| Flutter | Exploring             |
+| Dart    | Practicing            |
+| PHP     | Project Experience    |
+| MySQL   | Project Experience    |
+
+---
+
+## 🌱 Currently Learning
+
+- 📱 Advanced Flutter Development
+- 💻 C# and .NET Development
+- 🗄️ Database Management
+- 🔧 Git & GitHub
+- 🧠 Problem Solving
+
+---
+
+## 🏆 My Achievements & Goals
+
+- ✅ Built a web-based learning project.
+- ✅ Worked with PHP and MySQL.
+- 🎯 Build more real-world applications.
+- 🎯 Improve problem-solving skills.
+- 🎯 Become a skilled software developer.
+
+---
+
+## 📊 GitHub Journey
+
+**My Development Activity**
+
+- 💻 Every project is a new learning experience.
+- 🌱 Every commit is a step forward.
+- 🚀 Always working towards becoming better.
+
+**My GitHub Contributions**
+
+Check out my contribution graph below on my GitHub profile.
+
+---
+
+## ⚡ Quick Facts
+
+```text
+Name       : Jinal
+Role       : Computer Engineering Student
+Focus      : Software Development
+Languages  : Python, C#, C, Dart, PHP
+Frameworks : Flutter, .NET
+Database   : MySQL
+Goal       : Build useful real-world solutions
+```
+
+---
+
+## 💭 My Developer Philosophy
+
+> "Great developers are not born knowing everything.
+> They grow by learning, experimenting, and building."
 
 ---
 
 ## 🤝 Let's Connect
 
-\<p>   \<a href="[https://github.com/YOUR_USERNAME](https://github.com/YOUR_USERNAME)">     \<img src="[https://img.shields.io/badge/GitHub-Explore_My_Work-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Explore_My_Work-181717?style=for-the-badge\&logo=github)" />   \</a> \</p>
+- 💻 GitHub: Explore my repositories.
+- 🌱 Always open to learning and collaboration.
 
 ---
 
 \<p align="center">
-&#x20; \<i>"Small Steps, Big Dreams, Endless Possibilities."\</i> ✨
+&#x20; \*\*✨ Learn • Build • Improve • Repeat ✨\*\*
 \</p>
 
-
-<!--
-**jinal2507/jinal2507** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+\<p align="center">
+&#x20; Thanks for visiting my profile!
+\</p>
